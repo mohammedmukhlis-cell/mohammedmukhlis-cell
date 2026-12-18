@@ -22,6 +22,8 @@
 ### Latest Releases
 
 <!-- releases:start -->
+- **[BitChord-Local v1.11.1.16](https://github.com/mohammedmukhlis-cell/BitChord-Local/releases/tag/v1.11.1.16)** — 2026-12-18
+- **[BitChord-Local v1.11.1](https://github.com/mohammedmukhlis-cell/BitChord-Local/releases/tag/v1.11.1)** — 2026-12-18
 - **[The Watcher v1.0.0](https://github.com/mohammedmukhlis-cell/mukhlis-money-ledger-app/releases/tag/v1.0.0)** — 2026-12-09
 - **[BitChord-Local v1.10.1](https://github.com/mohammedmukhlis-cell/BitChord-Local/releases/tag/v1.10.1)** — 2026-11-29
 <!-- releases:end -->

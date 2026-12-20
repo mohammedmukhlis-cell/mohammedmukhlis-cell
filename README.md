@@ -22,10 +22,10 @@
 ### Latest Releases
 
 <!-- releases:start -->
-- **[BitChord-Local v1.11.1.16](https://github.com/mohammedmukhlis-cell/BitChord-Local/releases/tag/v1.11.1.16)** — 2026-12-18
-- **[BitChord-Local v1.11.1](https://github.com/mohammedmukhlis-cell/BitChord-Local/releases/tag/v1.11.1)** — 2026-12-18
-- **[The Watcher v1.0.0](https://github.com/mohammedmukhlis-cell/mukhlis-money-ledger-app/releases/tag/v1.0.0)** — 2026-12-09
-- **[BitChord-Local v1.10.1](https://github.com/mohammedmukhlis-cell/BitChord-Local/releases/tag/v1.10.1)** — 2026-11-29
+- **[BitChord-Local v1.11.1.19](https://github.com/mohammedmukhlis-cell/BitChord-Local/releases/tag/v1.11.1.19)** — 2026-12-20
+- **[BitChord-Local v1.11.1.18](https://github.com/mohammedmukhlis-cell/BitChord-Local/releases/tag/v1.11.1.18)** — 2026-12-20
+- **[bitchord-webOS webos-sync-50555117240](https://github.com/mohammedmukhlis-cell/bitchord-webOS/releases/tag/webos-sync-50555117240)** — 2026-12-19
+- **[bitchord-webOS webos-sync-50553771102](https://github.com/mohammedmukhlis-cell/bitchord-webOS/releases/tag/webos-sync-50553771102)** — 2026-12-19
 <!-- releases:end -->
 
 ### Focus & Stack
